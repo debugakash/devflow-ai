@@ -1,0 +1,36 @@
+info:
+  name: Create Activity
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/activities"
+  body:
+    type: json
+    data: |
+      
+      {
+        "repositoryId": "6ace45c72e17c0ce212787f1",
+        "type": "commit",
+        "source": "github",
+        "externalId": "abc123def456",
+        "title": "Add initial project setup",
+        "content": "Created the initial application structure and configured the project dependencies.",
+        "url": "https://github.com/my-team/my-project/commit/abc123def456",
+        "author": "Akash",
+        "occurredAt": "2026-10-13T14:45:00.000Z",
+        "metadata": {
+          "commitHash": "abc123def456",
+          "branch": "main",
+          "changedFiles": 5
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

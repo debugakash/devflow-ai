@@ -1,0 +1,26 @@
+info:
+  name: Create Repository
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/repositories"
+  body:
+    type: json
+    data: |
+      
+      {
+        "provider": "github",
+        "fullName": "my-team/my-project",
+        "url": "https://github.com/my-team/my-project",
+        "defaultBranch": "main"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

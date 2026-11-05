@@ -1,0 +1,29 @@
+info:
+  name: List Activities
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/activities?repositoryId=6ace45c72e17c0ce212787f1&type=commit&page=1&limit=10"
+  params:
+    - name: repositoryId
+      value: 6ace45c72e17c0ce212787f1
+      type: query
+    - name: type
+      value: commit
+      type: query
+    - name: page
+      value: "1"
+      type: query
+    - name: limit
+      value: "10"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
