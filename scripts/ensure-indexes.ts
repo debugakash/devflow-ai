@@ -33,6 +33,10 @@ async function main(): Promise<void> {
           { name: "activities_repository_type_occurredAt" },
         ),
 
+      db
+        .collection("activities")
+        .createIndex({ occurredAt: -1 }, { name: "activities_occurredAt" }),
+
       db.collection("repositories").createIndex(
         { provider: 1, fullName: 1 },
         {

@@ -12,28 +12,32 @@ const overviewItems = [
     value: "03",
     description: "Projects in your workspace",
     icon: BookOpenText,
-    iconClass: "bg-indigo-50 text-indigo-600",
+    iconClass:
+      "bg-indigo-500/10 text-indigo-600 dark:bg-indigo-400/10 dark:text-indigo-400",
   },
   {
     label: "Commits indexed",
     value: "248",
     description: "Across imported repositories",
     icon: GitCommitHorizontal,
-    iconClass: "bg-emerald-50 text-emerald-600",
+    iconClass:
+      "bg-emerald-500/10 text-emerald-600 dark:bg-emerald-400/10 dark:text-emerald-400",
   },
   {
     label: "Documents",
     value: "36",
     description: "Project knowledge sources",
     icon: FileText,
-    iconClass: "bg-amber-50 text-amber-600",
+    iconClass:
+      "bg-amber-500/10 text-amber-600 dark:bg-amber-400/10 dark:text-amber-400",
   },
   {
     label: "Open reviews",
     value: "05",
     description: "Items awaiting your attention",
     icon: GitPullRequest,
-    iconClass: "bg-violet-50 text-violet-600",
+    iconClass:
+      "bg-violet-500/10 text-violet-600 dark:bg-violet-400/10 dark:text-violet-400",
   },
 ];
 
@@ -54,7 +58,7 @@ export function OverviewCards() {
           return (
             <article
               key={item.label}
-              className="rounded-xl border border-border bg-card p-5 transition-shadow hover:shadow-sm"
+              className="group rounded-xl border border-border bg-card p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/20 hover:shadow-md"
             >
               <div className="flex items-start justify-between">
                 <div
@@ -62,13 +66,19 @@ export function OverviewCards() {
                 >
                   <Icon size={19} strokeWidth={1.8} />
                 </div>
-                <ArrowUpRight size={16} className="text-muted-foreground" />
+
+                <ArrowUpRight
+                  size={16}
+                  className="text-muted-foreground transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                />
               </div>
 
               <p className="mt-5 text-sm text-muted-foreground">{item.label}</p>
+
               <p className="mt-1 text-2xl font-semibold tracking-tight text-card-foreground">
                 {item.value}
               </p>
+
               <p className="mt-1 text-xs leading-5 text-muted-foreground">
                 {item.description}
               </p>

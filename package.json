@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "db:indexes": "tsx scripts/ensure-indexes.ts"
+    "db:indexes": "tsx scripts/ensure-indexes.ts",
+    "db:explain": "tsx scripts/explain-activity-query.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

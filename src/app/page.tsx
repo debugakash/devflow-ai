@@ -1,10 +1,4 @@
-import {
-  ArrowRight,
-  ArrowUpRight,
-  GitBranch,
-  Plus,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight, GitBranch, Sparkles } from "lucide-react";
 
 import { AppHeader } from "@/components/layout/app-header";
 import { AppSidebar } from "@/components/layout/app-sidebar";
@@ -36,14 +30,6 @@ export default function Home() {
                 your project knowledge in sync.
               </p>
             </div>
-
-            <button
-              type="button"
-              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-            >
-              <Plus size={17} />
-              Import repository
-            </button>
           </section>
 
           <section className="relative overflow-hidden rounded-2xl bg-slate-950 p-6 text-white sm:p-8">
@@ -93,7 +79,7 @@ export default function Home() {
             <RecentActivity />
 
             <section className="rounded-xl border border-border bg-card p-5">
-              <div className="flex items-start justify-between">
+              <div className="flex items-start justify-between gap-3">
                 <div>
                   <h2 className="text-sm font-semibold text-foreground">
                     Project intelligence
@@ -103,54 +89,57 @@ export default function Home() {
                   </p>
                 </div>
 
-                <div className="flex size-9 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600">
+                <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-indigo-500/10 text-indigo-600 dark:bg-indigo-400/10 dark:text-indigo-400">
                   <Sparkles size={18} />
                 </div>
               </div>
 
               <div className="mt-5 space-y-3">
-                <div className="rounded-lg border border-border p-4">
+                <div className="rounded-lg border border-border p-4 transition-all duration-200 hover:border-indigo-500/30 hover:bg-accent/30">
                   <div className="flex items-center gap-2">
-                    <div className="size-2 rounded-full bg-indigo-500" />
+                    <div className="size-2 shrink-0 rounded-full bg-indigo-500" />
                     <p className="text-sm font-medium text-foreground">
                       Ask your project
                     </p>
-                    <span className="ml-auto rounded-md bg-muted px-2 py-1 text-[10px] font-medium text-muted-foreground">
+                    <span className="ml-auto shrink-0 rounded-md bg-muted px-2 py-1 text-[10px] font-medium text-muted-foreground">
                       Planned
                     </span>
                   </div>
+
                   <p className="mt-2 text-xs leading-5 text-muted-foreground">
                     Get answers grounded in commits and project documents, with
                     evidence you can verify.
                   </p>
                 </div>
 
-                <div className="rounded-lg border border-border p-4">
+                <div className="rounded-lg border border-border p-4 transition-all duration-200 hover:border-amber-500/30 hover:bg-accent/30">
                   <div className="flex items-center gap-2">
-                    <div className="size-2 rounded-full bg-amber-500" />
+                    <div className="size-2 shrink-0 rounded-full bg-amber-500" />
                     <p className="text-sm font-medium text-foreground">
                       Documentation consistency
                     </p>
-                    <span className="ml-auto rounded-md bg-muted px-2 py-1 text-[10px] font-medium text-muted-foreground">
+                    <span className="ml-auto shrink-0 rounded-md bg-muted px-2 py-1 text-[10px] font-medium text-muted-foreground">
                       Planned
                     </span>
                   </div>
+
                   <p className="mt-2 text-xs leading-5 text-muted-foreground">
                     Identify possible mismatches between implementation and
                     documentation for human review.
                   </p>
                 </div>
 
-                <div className="rounded-lg border border-border p-4">
+                <div className="rounded-lg border border-border p-4 transition-all duration-200 hover:border-emerald-500/30 hover:bg-accent/30">
                   <div className="flex items-center gap-2">
-                    <div className="size-2 rounded-full bg-emerald-500" />
+                    <div className="size-2 shrink-0 rounded-full bg-emerald-500" />
                     <p className="text-sm font-medium text-foreground">
                       Architecture decision records
                     </p>
-                    <span className="ml-auto rounded-md bg-muted px-2 py-1 text-[10px] font-medium text-muted-foreground">
+                    <span className="ml-auto shrink-0 rounded-md bg-muted px-2 py-1 text-[10px] font-medium text-muted-foreground">
                       Planned
                     </span>
                   </div>
+
                   <p className="mt-2 text-xs leading-5 text-muted-foreground">
                     Preserve the reasoning behind important technical decisions
                     in one searchable workspace.
@@ -160,7 +149,7 @@ export default function Home() {
 
               <button
                 type="button"
-                className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors duration-200 hover:text-primary"
               >
                 Explore the roadmap
                 <ArrowUpRight size={15} />
